@@ -1,0 +1,52 @@
+.game-board {
+  margin: 25px;
+  width: 500px;
+  height: 500px;
+  border: 1px solid #ccc;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  grid-gap: 25px;
+}
+
+.game-cell {
+    border: 1px solid #ccc;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 60px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.game-info {
+  margin-top: 15px;
+  font-size: 1.3rem;
+  color: #f00b0b;
+}
+
+.reset-button {
+  margin-top: 20px;
+  background-color: #ff4d4d;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.reset-button:hover {
+  background-color: #d93636;
+}
+
+.game-cell.text-blue { 
+    color: #2cccff; 
+}
+
+.game-cell.text-red {
+     color: #ff6651; 
+}
